@@ -1,0 +1,17 @@
+const plugin = {
+  name: "ithinkplugin",
+  description: "Dio's ithinkplugin for Revenge Mobile",
+  version: "1.0.0",
+  authors: [{ name: "dio" }],
+
+  start() {
+    console.log("[ithinkplugin] DIO THINK MODE ACTIVATED");
+    revenge.showToast("ithinkplugin by dio - Loaded Successfully");
+  },
+
+  stop() {
+    console.log("[ithinkplugin] Stopped");
+  }
+};
+
+export default plugin;
